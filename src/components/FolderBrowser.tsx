@@ -258,7 +258,7 @@ export function FolderBrowser({
   downloadedIds: Set<string>;
   onClearDownloaded: (folders: FolderSummary[] | null) => void;
 }) {
-  const [groupMode, setGroupMode] = useState<GroupMode>("folder");
+  const [groupMode, setGroupMode] = useState<GroupMode>("genre");
   const folders =
     groupMode === "tag"
       ? tagFolders
